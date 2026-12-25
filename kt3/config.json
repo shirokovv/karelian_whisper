@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "epochs": 1,
+  "effective_batch": 4,
+  "micro_batch": 2,
+  "decode_batch": 4,
+  "window_seconds": 25,
+  "checkpoint_seconds": 150,
+  "night_seconds": 28800,
+  "thermal_margin": 1.3,
+  "models": {
+    "B0": ["openai/whisper-small", "973afd24965f72e36ca33b3055d56a652f456b4d"],
+    "B1": ["facebook/mms-1b-all", "3d33597edbdaaba14a8e858e2c8caa76e3cec0cd"],
+    "E3": ["ai-sage/GigaAM-v3", "343e30c65f5179325848dc5424d62e102e4753af", "de3d165fdcde8cc5a5091e5dcc948dca9f6e7723ccbc2285662a68c1d151f9b0"],
+    "E4": ["ai-sage/GigaAM-Multilingual", "ac7c6db08133f83478451a659f8470ee8ab47a2d", "8987425c98b01c3ae3ce8c932fcde648249045aa838a537dd14b9de65abb256d"]
+  }
+}
